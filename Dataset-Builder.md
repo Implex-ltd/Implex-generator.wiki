@@ -41,7 +41,3 @@ You can use the following options with the Dataset Builder:
 ## Resources
 
 For more information and detailed instructions, refer to the [hcaptcha-model-factory](https://github.com/captcha-challenger/hcaptcha-model-factory) repository.
-
----
-
-This content provides a guide to using the Dataset Builder, explains the steps involved, and highlights options and additional steps for working with datasets. Please make sure to paste this content into a new page in your GitHub Wiki and format it using Markdown as needed.
