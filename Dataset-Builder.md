@@ -36,7 +36,7 @@ You can use the following options with the Dataset Builder:
    - Use `make scrape` to scrape images. The resulting dataset will be stored in the `assets/scrapped` folder.
 
 2. Removing Invalid JPEG Files:
-   - Utilize `scripts/remover.py` to remove invalid JPEG files, such as images with 0 bytes. This step helps prevent issues during training.
+   - Utilize `-c` argument to remove invalid JPEG files, such as images with 0 bytes. This step helps prevent issues during training.
 
 ## Resources
 
