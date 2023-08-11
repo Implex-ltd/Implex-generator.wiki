@@ -5,4 +5,4 @@ Average wiki
 ## Table of Contents
 
 - [Installation-Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Installation-Guide)
-- [Section 2](#section-2)
+- [Dataset-Builder](https://github.com/Implex-ltd/Implex-generator/wiki/Dataset-Builder)
