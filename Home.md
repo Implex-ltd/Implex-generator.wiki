@@ -4,8 +4,6 @@ Welcome to the Implex Generator Wiki! This wiki serves as a central hub for docu
 
 ## Table of Contents
 
-## Table of Contents
-
 - [Installation Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Installation-Guide)
   - [Requirements](https://github.com/Implex-ltd/Implex-generator/wiki/Installation-Guide#requirements)
   - [Installation Steps](https://github.com/Implex-ltd/Implex-generator/wiki/Installation-Guide#installation-steps)
