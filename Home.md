@@ -4,7 +4,5 @@ Average wiki
 
 ## Table of Contents
 
-- [Section 1](#section-1)
-  - [Subsection A](#subsection-a)
-  - [Subsection B](#subsection-b)
+- [Installation-Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Installation-Guide)
 - [Section 2](#section-2)
