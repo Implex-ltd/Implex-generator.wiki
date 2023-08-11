@@ -22,6 +22,7 @@ Go to `config.json` then put `browser_amount` to **0**
 
 **Additional Notes:**
 If you launch gologin using windows app it may overwrite new NPM browser version
+
 ---
 
 ## Further Assistance
