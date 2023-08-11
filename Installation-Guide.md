@@ -1,7 +1,3 @@
-Certainly! Here's the improved and formatted `README.md` content for your wiki:
-
----
-
 # Installation Guide
 
 ## Requirements
@@ -74,7 +70,3 @@ Before installing and using the generator, ensure that the following requirement
 ## Troubleshooting
 
 If you encounter any issues during the installation process, please refer to the [Troubleshooting Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Troubleshooting) or reach out to our community for assistance.
-
----
-
-This formatted content provides a clear and structured guide for users to follow when installing and setting up your generator. Make sure to paste this content into a new page in your GitHub Wiki and adjust any links or details as necessary.
