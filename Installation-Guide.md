@@ -7,7 +7,6 @@ Before installing and using the generator, ensure that the following requirement
 - Operating System: Windows 10/11, Linux
 - Golang 1.20
 - Python 3.10.0
-- Gologin
 - Make
 
 ## Installation Steps
@@ -25,12 +24,7 @@ Before installing and using the generator, ensure that the following requirement
 
    Configure proxies and avatars by placing the necessary files in the `assets/input/avatars` directory.
 
-4. Obtain and Configure Gologin API Key:
-
-   - Download [Gologin](https://gologin.com/) and create an API key.
-   - Add the API key to the `/cmd/engine/config.json` file.
-
-5. Install Dependencies:
+4. Install Dependencies:
 
    Navigate to the `/scripts` directory and run the following command to install dependencies:
 
@@ -38,7 +32,7 @@ Before installing and using the generator, ensure that the following requirement
    make install
    ```
 
-6. Run the HSW Browser Engine:
+5. Run the HSW Browser Engine:
 
    Launch the HSW browser engine using the following command. Ensure that you use 0 threads during the initial launch.
 
@@ -46,7 +40,14 @@ Before installing and using the generator, ensure that the following requirement
    make engine
    ```
 
-7. Run the AI Solver:
+   You can spoof it by editing spoof.js file. You can check stealth by using `debug` target.
+
+   ```bash
+   make debug
+   ```
+
+
+6. Run the AI Solver:
 
    Execute the AI solver with the following command:
 
@@ -54,7 +55,7 @@ Before installing and using the generator, ensure that the following requirement
    make ai
    ```
 
-8. Run the Generator:
+7. Run the Generator:
 
    Run the generator using the following command:
 
