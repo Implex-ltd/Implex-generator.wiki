@@ -11,53 +11,53 @@ Before installing and using the generator, ensure that the following requirement
 
 ## Installation Steps
 
-1. Clone or Download the Repository:
+### 1. Clone or Download the Repository:
 
-   Clone the repository from [here](https://github.com/Implex-ltd/Implex-generator) or download the ZIP archive.
+   - Clone the repository from [here](https://github.com/Implex-ltd/Implex-generator) or download the ZIP archive.
 
-2. Install `make`:
+### 2. Install `make`:
 
    - For Windows: Follow the steps provided in [this Stack Overflow post](https://stackoverflow.com/questions/32127524/how-to-install-and-use-make-in-windows).
    - For Linux: You can install `make` using package managers like `apt` on Ubuntu. Check out [this guide](https://linuxhint.com/install-make-ubuntu/) for instructions.
 
-3. Configure Proxies and Avatars:
+### 3. Configure Proxies and Avatars:
 
-   Configure proxies and avatars by placing the necessary files in the `assets/input/avatars` directory.
+   - Configure proxies and avatars by placing the necessary files in the `assets/input/avatars` directory.
 
-4. Install Dependencies:
+### 4. Install Dependencies:
 
-   Navigate to the `/scripts` directory and run the following command to install dependencies:
+   - Navigate to the `/scripts` directory and run the following command to install dependencies:
 
    ```bash
    make install
    ```
 
-5. Run the HSW Browser Engine:
+### 5. Run the HSW Browser Engine:
 
-   Launch the HSW browser engine using the following command. Ensure that you use 0 threads during the initial launch.
+   - Launch the HSW browser engine using the following command. Ensure that you use 0 threads during the initial launch.
 
    ```bash
    make engine
    ```
 
-   You can spoof it by editing spoof.js file. You can check stealth by using `debug` target.
+   - You can spoof it by editing spoof.js file. You can check stealth by using `debug` target.
 
    ```bash
    make debug
    ```
 
 
-6. Run the AI Solver:
+### 6. Run the AI Solver:
 
-   Execute the AI solver with the following command:
+   - Execute the AI solver with the following command:
 
    ```bash
    make ai
    ```
 
-7. Run the Generator:
+### 7. Run the Generator:
 
-   Run the generator using the following command:
+   - Run the generator using the following command:
 
    ```bash
    make implex
