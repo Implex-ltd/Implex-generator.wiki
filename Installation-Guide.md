@@ -70,4 +70,6 @@ Before installing and using the generator, ensure that the following requirement
 
 ## Troubleshooting
 
-If you encounter any issues during the installation process, please refer to the [Troubleshooting Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Troubleshooting) or reach out to our community for assistance.
+- If you encounter any issues during the installation process, please refer to the [Troubleshooting Guide](https://github.com/Implex-ltd/Implex-generator/wiki/Troubleshooting) or reach out to our community for assistance.
+
+- Please take care of `%tmp%` folder.
